@@ -3,7 +3,6 @@
 This project is a Python implementation of a simple **N-body gravitational simulation**, based on Newton’s law of gravitation. It visualizes how particles (e.g., stars, planets, or satellites) interact under gravity and tracks their kinetic and potential energies over time.
 
 <p align="center">
-  <img src="nbody.png" alt="N-body Simulation Example" width="400"/>
 </p>
 
 ---
